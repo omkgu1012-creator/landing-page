@@ -1,0 +1,212 @@
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        text-shadow: 0 0 10px rgba(0, 255, 65, 0.5),
+                     0 0 20px rgba(0, 255, 65, 0.3);
+    }
+    50% {
+        text-shadow: 0 0 20px rgba(0, 255, 65, 0.8),
+                     0 0 40px rgba(0, 255, 65, 0.5);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes scanlines {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(100vh);
+    }
+}
+
+@keyframes glitch-anim {
+    0% {
+        text-shadow: -2px 0 #ff00ff, 2px 0 #00ffff;
+    }
+    14% {
+        text-shadow: -2px 0 #ff00ff, 2px 0 #00ffff;
+    }
+    15% {
+        text-shadow: 2px 0 #ff00ff, -2px 0 #00ffff;
+    }
+    49% {
+        text-shadow: 2px 0 #ff00ff, -2px 0 #00ffff;
+    }
+    50% {
+        text-shadow: -2px 0 #ff00ff, 2px 0 #00ffff;
+    }
+    100% {
+        text-shadow: -2px 0 #ff00ff, 2px 0 #00ffff;
+    }
+}
+
+@keyframes circuit-pulse {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+/* Animation Classes */
+.animate-fade-in {
+    animation: fadeIn 0.6s ease-in;
+}
+
+.animate-slide-up {
+    animation: slideUp 0.6s ease-out;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-rotate {
+    animation: rotate 20s linear infinite;
+}
+
+.animate-glow {
+    animation: glow 2s ease-in-out infinite;
+}
+
+.animate-pulse {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.glitch {
+    position: relative;
+}
+
+.glitch:hover h1 {
+    animation: glitch-anim 0.3s ease;
+}
+
+/* Scroll Animation */
+.scroll-animate {
+    opacity: 0;
+    animation: slideUp 0.6s ease-out forwards;
+}
+
+/* Stagger Animation */
+.stagger-item {
+    opacity: 0;
+    animation: slideUp 0.6s ease-out forwards;
+}
+
+.stagger-item:nth-child(1) { animation-delay: 0.1s; }
+.stagger-item:nth-child(2) { animation-delay: 0.2s; }
+.stagger-item:nth-child(3) { animation-delay: 0.3s; }
+.stagger-item:nth-child(4) { animation-delay: 0.4s; }
+.stagger-item:nth-child(5) { animation-delay: 0.5s; }
+.stagger-item:nth-child(6) { animation-delay: 0.6s; }
+
+/* Parallax Effect */
+.parallax {
+    perspective: 1000px;
+}
+
+/* Loading Animation */
+@keyframes loading {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.loading-bar {
+    animation: loading 2s infinite;
+}
+
+/* Neon Effect */
+.neon {
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.5),
+                 0 0 20px rgba(0, 255, 65, 0.3),
+                 0 0 30px rgba(0, 255, 65, 0.2),
+                 0 0 40px rgba(0, 255, 65, 0.1);
+}
+
+/* Hover Scale */
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* Tech Background Animation */
+@keyframes techBg {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+.tech-bg {
+    background-size: 200% 200%;
+    animation: techBg 10s ease infinite;
+}
